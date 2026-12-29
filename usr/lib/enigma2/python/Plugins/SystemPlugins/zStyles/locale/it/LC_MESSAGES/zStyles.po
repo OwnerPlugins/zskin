@@ -21,7 +21,7 @@ msgid "All png are removed from folder!"
 msgstr "Tutti i PNG vengono rimossi dalla cartella!"
 
 msgid "Close"
-msgstr "Vicino"
+msgstr "Chiudi"
 
 msgid "Current skin can not styled!"
 msgstr "La pelle attuale non può essere modellata!"
@@ -30,10 +30,10 @@ msgid "Default"
 msgstr "Predefinito"
 
 msgid "Del Line"
-msgstr "Della Linea"
+msgstr "Elimina linea"
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "File Commander - Addon"
 msgstr "File Commander - Componente aggiuntivo"
@@ -48,7 +48,7 @@ msgid "Info..."
 msgstr "Informazioni..."
 
 msgid "Ins Line"
-msgstr "Linea Ins"
+msgstr "Inserisci linea"
 
 msgid "Missing %s !"
 msgstr "%s mancanti!"
@@ -81,10 +81,10 @@ msgid "Remove all png Poster:"
 msgstr "Rimuovi tutto il poster png:"
 
 msgid "Reset skin"
-msgstr "Reimposta la pelle"
+msgstr "Reimposta la skin"
 
 msgid "Reset skin?"
-msgstr "Reimpostare la pelle?"
+msgstr "Reimpostare la skin?"
 
 msgid "Restart GUI now?"
 msgstr "Riavviare la GUI adesso?"
@@ -99,13 +99,13 @@ msgid "Set Your Apikey TMDB"
 msgstr "Imposta il tuo TMDB Apikey"
 
 msgid "Setup"
-msgstr "Impostare"
+msgstr "Impostazioni"
 
 msgid "Skin exist!! Do you really want to Upgrade?"
 msgstr "La pelle esiste!! Vuoi davvero eseguire l'aggiornamento?"
 
 msgid "Skin update:"
-msgstr "Aggiornamento della pelle:"
+msgstr "Aggiornamento della skin:"
 
 msgid "Style presets contains errors!"
 msgstr "I preset di stile contengono errori!"

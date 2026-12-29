@@ -1,20 +1,11 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 17:42+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Spanish <es@tp.org.es>\n"
-"Language: es\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 17:42+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Spanish <es@tp.org.es>\nLanguage: es\nPlural-Forms: nplurals=2; plural=(n != 1);\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "All png are removed from folder!"
 msgstr "¡Todos los png se eliminan de la carpeta!"
 
 msgid "Close"
-msgstr "Cerca"
+msgstr "Cerrar"
 
 msgid "Current skin can not styled!"
 msgstr "¡La piel actual no se puede diseñar!"
@@ -26,7 +17,7 @@ msgid "Del Line"
 msgstr ""
 
 msgid "Exit"
-msgstr "Salida"
+msgstr "Salir"
 
 msgid "File Commander - Addon"
 msgstr "Comandante de archivos - Complemento"
@@ -83,7 +74,7 @@ msgid "Restart GUI now?"
 msgstr "¿Reiniciar la GUI ahora?"
 
 msgid "Save"
-msgstr "Ahorrar"
+msgstr "Guardar"
 
 msgid "Set Your Apikey OMDB"
 msgstr "Configure su OMDB de Apikey"

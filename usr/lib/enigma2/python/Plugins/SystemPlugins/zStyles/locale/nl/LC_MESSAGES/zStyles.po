@@ -32,7 +32,7 @@ msgid "Del Line"
 msgstr "Del Lijn"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "File Commander - Addon"
 msgstr "Bestandscommandant - Add-on"
