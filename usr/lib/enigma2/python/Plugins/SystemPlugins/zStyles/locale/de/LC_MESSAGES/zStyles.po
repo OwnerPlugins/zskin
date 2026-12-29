@@ -33,7 +33,7 @@ msgid "Del Line"
 msgstr ""
 
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 msgid "File Commander - Addon"
 msgstr "File Commander - Addon"

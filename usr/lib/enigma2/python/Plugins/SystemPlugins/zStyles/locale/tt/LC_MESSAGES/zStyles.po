@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 17:43+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Tatar\n"
-"Language: tt\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 17:43+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Tatar\nLanguage: tt\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "All png are removed from folder!"
 msgstr "Барлык png папкадан алынды!"
@@ -43,7 +35,7 @@ msgid "Ins Line"
 msgstr ""
 
 msgid "Missing %s !"
-msgstr "Сагыну% s!"
+msgstr "Сагыну%s!"
 
 msgid "No previous styled skin - restore canceled!"
 msgstr "Элеккеге тире юк - торгызу юкка чыгарылды!"
